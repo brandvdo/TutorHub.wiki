@@ -1,5 +1,5 @@
 # **API Documentation**
-
+<br/><br/>
  **POST**
  **/register**
 
@@ -14,6 +14,7 @@ Body of post requires:
 </ul>
 
 <p>A successful post will reply with the user's ID, full name, and email address</p>
+<br/><br/><br/><br/>
 
  **POST**
  **/login**
